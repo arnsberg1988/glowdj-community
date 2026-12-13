@@ -4,7 +4,7 @@ Glow DJ — плеер для DJ-сетов на Windows и Android. Сохра�
 
 ## Отзывы и идеи
 
-- [Обсудить Glow DJ](https://github.com/arnsberg1988/glowdj-community/discussions) — расскажите, как вы слушаете сеты, задайте вопрос или предложите улучшение.
+- [Оставить отзыв или предложить идею](https://github.com/arnsberg1988/glowdj-community/discussions/1) — закреплённое обсуждение о Glow DJ и «Любимых отрезках».
 - [Сообщить об ошибке](https://github.com/arnsberg1988/glowdj-community/issues/new) — укажите платформу и версию Glow DJ, опишите, что произошло и как это повторить.
 
 ## Скачать
