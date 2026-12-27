@@ -1,22 +1,90 @@
-# Glow DJ
+<p align="center">
+  <img src="assets/glow-dj-banner.png" alt="Glow DJ — DJ sets, favorite segments and music-reactive visuals" width="100%">
+</p>
 
-Glow DJ — плеер для DJ-сетов на Windows и Android. Сохраняйте любимые моменты из миксов и слушайте их вперемешку. В Windows музыка сопровождается светомузыкой по краям экрана или в полноэкранном ТВ-режиме.
+# Glow DJ — DJ set player for Windows
 
-## Отзывы и идеи
+**Бесплатный музыкальный плеер для DJ-сетов и клубной музыки.** Glow DJ сам подбирает миксы по жанрам, запоминает любимые моменты и превращает экран в светомузыку.
 
-- [Оставить отзыв или предложить идею](https://github.com/arnsberg1988/glowdj-community/discussions/1) — закреплённое обсуждение о Glow DJ и «Любимых отрезках».
-- [Сообщить об ошибке](https://github.com/arnsberg1988/glowdj-community/issues/new) — укажите платформу и версию Glow DJ, опишите, что произошло и как это повторить.
+**A free DJ-set player for club music.** Discover mixes, save the moments you love and enjoy music-reactive lighting on your desktop or TV.
 
-## Скачать
+<p align="center">
+  <a href="https://github.com/arnsberg1988/glowdj-community/releases/download/v0.2.53/GlowDJ-0.2.53.exe"><img src="assets/download-windows.png" alt="Download Glow DJ for Windows — скачать EXE" width="420"></a>
+</p>
 
-**[Скачать Glow DJ 0.2.53 для Windows (EXE)](https://github.com/arnsberg1988/glowdj-community/releases/download/v0.2.53/GlowDJ-0.2.53.exe)** · [Страница первой публичной беты](https://github.com/arnsberg1988/glowdj-community/releases/tag/v0.2.53)
+<p align="center">
+  <strong>Windows beta 0.2.53</strong> · Бесплатно / Free · Portable EXE · 5.83 MiB<br>
+  <a href="https://github.com/arnsberg1988/glowdj-community/releases/download/v0.2.53/GlowDJ-0.2.53.exe">Прямая ссылка / Direct download</a> · <a href="https://github.com/arnsberg1988/glowdj-community/releases">Все версии / Releases</a> · <a href="https://github.com/arnsberg1988/glowdj-community/discussions/1">Отзывы / Feedback</a>
+</p>
 
-Glow DJ — бесплатный независимый проект с экспериментальным подключением к PromoDJ. Ссылка на оригинальную страницу микса доступна в плеере. Версия переносимая, настройки и любимые отрезки сохраняются в папке Data и при обновлениях. Публичный канал обновлений работает без аккаунта и токена GitHub.
+<p align="center">
+  <img src="assets/station.png" alt="Glow DJ player with automatic DJ mix queue, genre selection and a real-time equalizer" width="100%">
+</p>
 
-EXE пока без цифровой подписи издателя, поэтому Windows SmartScreen может показать предупреждение. Беты Android и Wear OS пока проходят закрытое тестирование.
+## Любимые отрезки · Favorite segments
 
-## English
+Наш любимый момент в Glow DJ. Когда в сете начинается особенно крутая часть, нажмите **«Запомнить отрезок»**, а в конце — **«Сохранить отрезок»**. Плеер запомнит границы фрагмента. Можно собирать моменты из разных миксов и слушать их по кругу, вперемешку, без повторов до следующего круга. Целый сет тоже можно добавить одним лайком.
 
-**[Download Glow DJ 0.2.53 for Windows](https://github.com/arnsberg1988/glowdj-community/releases/download/v0.2.53/GlowDJ-0.2.53.exe)** — the first public beta of our independent DJ-set player. Enjoy automatic selections, favorite segments, music-reactive visuals and audio effects. Public updates require no GitHub account or token and preserve your data. The PromoDJ integration is experimental.
+Mark the start and end of your favorite part of a DJ set. Glow DJ remembers both positions, so you can build a collection of the best moments from different mixes and shuffle them on repeat. You can also save an entire set with a single like.
 
-[Share feedback or ideas](https://github.com/arnsberg1988/glowdj-community/discussions/1) · [Report a bug](https://github.com/arnsberg1988/glowdj-community/issues/new)
+<p align="center">
+  <img src="assets/favorite-segments.png" alt="Favorite segments library in Glow DJ, showing a saved start and end time" width="100%">
+</p>
+
+## Светомузыка и Мику · Music-reactive visuals
+
+Включите подсветку по краям рабочего стола или полноэкранный ТВ-режим на чёрном фоне. Вспышки и метеоры реагируют на басы, средние и высокие частоты. Мику танцует в такт музыке, и её можно включать отдельно.
+
+Enjoy reactive edge lighting or a full-screen visualizer for a TV. Bass, mids and treble drive the effects. Miku dances along to the music and can be enabled independently.
+
+<p align="center">
+  <img src="assets/tv-mode.gif" alt="Silent demonstration of Glow DJ's full-screen music-reactive lighting and dancing Miku" width="100%">
+</p>
+
+## Что ещё есть · More features
+
+| Возможность | Feature |
+| --- | --- |
+| Автоматические подборки по жанрам и свежим сетам | Automatic mix discovery by genre and freshness |
+| Лайки любимых диджеев и исключение нежелательных миксов | DJ favorites and mix exclusions |
+| История прослушивания, восстановление очереди и позиции | Listening history, queue and playback resume |
+| Шесть пространственных стереоэффектов | Six spatial stereo effects |
+| Вывод звука на несколько устройств с раздельной громкостью, задержкой и балансом | Multiple audio outputs with independent volume, delay and balance |
+| Четыре темы, анимированный эквалайзер и 10 языков | Four themes, animated equalizer and 10 languages |
+
+<details>
+  <summary>Посмотреть настройки звуковых эффектов / Preview sound effects</summary>
+  <p align="center"><img src="assets/audio-effects.png" alt="Spatial audio effects settings in Glow DJ" width="100%"></p>
+</details>
+
+## Как начать · Getting started
+
+1. Скачайте EXE выше и запустите его. / Download and launch the EXE.
+2. Выберите папку для переносимой версии. / Choose a folder for the portable player.
+3. Выберите жанры и нажмите «Слушать». / Select genres and press Listen.
+
+Настройки и любимые отрезки хранятся в папке `Data`. Публичные обновления загружаются из GitHub без регистрации и токена, сохраняя данные. Интерфейс выбирает язык системы автоматически, настройку языка можно изменить в плеере.
+
+Settings and favorites are stored in the `Data` folder. Public updates require no GitHub account or token and preserve your data. The interface follows your system language by default, with a manual language selector.
+
+> Сейчас доступна публичная Windows-бета. EXE пока без цифровой подписи издателя, поэтому SmartScreen может показать предупреждение. Версии для Android и Wear OS проходят закрытое тестирование.
+>
+> Windows public beta is available now. The EXE is currently unsigned, so Windows SmartScreen may show a warning. Android and Wear OS builds are in private testing.
+
+Glow DJ — независимый проект с экспериментальным подключением к PromoDJ. Ссылка на оригинальную страницу сета доступна в плеере. На скриншотах показан демонстрационный сеанс.
+
+Glow DJ is an independent project with experimental PromoDJ integration. Each mix links to its original page. Screenshots show a demonstration session.
+
+## Сообщество · Community
+
+Мы развиваем Glow DJ и будем рады вашим идеям — от новых танцев Мику до пожеланий по звуку и дизайну.
+
+We welcome ideas for Glow DJ, including new dance modes, audio features and interface improvements.
+
+- **[Оставить отзыв или предложить идею / Share feedback or ideas](https://github.com/arnsberg1988/glowdj-community/discussions/1)**
+- [Сообщить об ошибке / Report an issue](https://github.com/arnsberg1988/glowdj-community/issues/new)
+- [Скачать и посмотреть предыдущие версии / Browse releases](https://github.com/arnsberg1988/glowdj-community/releases)
+
+---
+
+<p align="center"><strong>Glow DJ</strong> · Beidel Labs</p>
