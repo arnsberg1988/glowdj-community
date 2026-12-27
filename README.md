@@ -2,19 +2,21 @@
   <img src="assets/glow-dj-banner.png" alt="Glow DJ — DJ sets, favorite segments and music-reactive visuals" width="100%">
 </p>
 
-# Glow DJ — DJ set player for Windows
+# Glow DJ — DJ set player for Windows and Android
 
 **Бесплатный музыкальный плеер для DJ-сетов и клубной музыки.** Glow DJ сам подбирает миксы по жанрам, запоминает любимые моменты и превращает экран в светомузыку.
 
 **A free DJ-set player for club music.** Discover mixes, save the moments you love and enjoy music-reactive lighting on your desktop or TV.
 
 <p align="center">
-  <a href="https://github.com/arnsberg1988/glowdj-community/releases/download/v0.2.53/GlowDJ-0.2.53.exe"><img src="assets/download-windows.png" alt="Download Glow DJ for Windows — скачать EXE" width="420"></a>
+  <a href="https://github.com/arnsberg1988/glowdj-community/releases/download/v0.2.53/GlowDJ-0.2.53.exe"><img src="assets/download-windows.png" alt="Download Glow DJ for Windows — скачать EXE" width="375"></a>
+  <a href="https://github.com/arnsberg1988/glowdj-community/releases/download/android-v0.6.0/GlowDJ-Android-0.6.0.apk"><img src="assets/download-android.png" alt="Download Glow DJ for Android — скачать APK" width="375"></a>
 </p>
 
 <p align="center">
-  <strong>Windows beta 0.2.53</strong> · Бесплатно / Free · Portable EXE · 5.83 MiB<br>
-  <a href="https://github.com/arnsberg1988/glowdj-community/releases/download/v0.2.53/GlowDJ-0.2.53.exe">Прямая ссылка / Direct download</a> · <a href="https://github.com/arnsberg1988/glowdj-community/releases">Все версии / Releases</a> · <a href="https://github.com/arnsberg1988/glowdj-community/discussions/1">Отзывы / Feedback</a><br>
+  <strong>Windows beta 0.2.53</strong> · Portable EXE · 5.83 MiB<br>
+  <strong>Android beta 0.6.0</strong> · APK · 4.31 MiB · Android 6.0 and up<br>
+  <a href="https://github.com/arnsberg1988/glowdj-community/releases/download/v0.2.53/GlowDJ-0.2.53.exe">Windows EXE</a> · <a href="https://github.com/arnsberg1988/glowdj-community/releases/download/android-v0.6.0/GlowDJ-Android-0.6.0.apk">Android APK</a> · <a href="https://github.com/arnsberg1988/glowdj-community/releases">Все версии / Releases</a> · <a href="https://github.com/arnsberg1988/glowdj-community/discussions/1">Отзывы / Feedback</a><br>
   <a href="https://arnsberg1988.github.io/glowdj-community/ru/">Сайт Glow DJ</a> · <a href="https://arnsberg1988.github.io/glowdj-community/">Website · 10 languages</a>
 </p>
 
@@ -36,7 +38,7 @@ Mark the start and end of your favorite part of a DJ set. Glow DJ remembers both
   <img src="assets/favorite-segments.png" alt="Favorite segments library in Glow DJ, showing a saved start and end time" width="100%">
 </p>
 
-## Светомузыка и Мику · Music-reactive visuals
+## Светомузыка и Мику · Music-reactive visuals (Windows)
 
 Включите подсветку по краям рабочего стола или полноэкранный ТВ-режим на чёрном фоне. Вспышки и метеоры реагируют на басы, средние и высокие частоты. Мику танцует в такт музыке, и её можно включать отдельно.
 
@@ -53,9 +55,9 @@ Enjoy reactive edge lighting or a full-screen visualizer for a TV. Bass, mids an
 | Автоматические подборки по жанрам и свежим сетам | Automatic mix discovery by genre and freshness |
 | Лайки любимых диджеев и исключение нежелательных миксов | DJ favorites and mix exclusions |
 | История прослушивания, восстановление очереди и позиции | Listening history, queue and playback resume |
-| Шесть пространственных стереоэффектов | Six spatial stereo effects |
-| Вывод звука на несколько устройств с раздельной громкостью, задержкой и балансом | Multiple audio outputs with independent volume, delay and balance |
-| Четыре темы, анимированный эквалайзер и 10 языков | Four themes, animated equalizer and 10 languages |
+| Шесть пространственных стереоэффектов (Windows) | Six spatial stereo effects (Windows) |
+| Вывод звука на несколько устройств с раздельной громкостью, задержкой и балансом (Windows) | Multiple audio outputs with independent volume, delay and balance (Windows) |
+| Цветовые темы, эквалайзер и 10 языков | Color themes, equalizer and 10 languages |
 
 <details>
   <summary>Посмотреть настройки звуковых эффектов / Preview sound effects</summary>
@@ -72,9 +74,15 @@ Enjoy reactive edge lighting or a full-screen visualizer for a TV. Bass, mids an
 
 Settings and favorites are stored in the `Data` folder. Public updates require no GitHub account or token and preserve your data. The interface follows your system language by default, with a manual language selector.
 
-> Сейчас доступна публичная Windows-бета. Версии для Android и Wear OS проходят закрытое тестирование.
+### Android
+
+Скачайте подписанный APK, подтвердите установку средствами Android и выберите жанры. Доступны фоновое воспроизведение, любимые отрезки, лайк всего сета, история, темы, спектральная кнопка Play/Pause, виджет и доступные системе команды медиасессии. Публичная Android-бета рассчитана на Android 6.0 и новее.
+
+Download the signed APK and confirm installation with Android. Enjoy background playback, favorite segments, saving whole sets, listening history, themes, a spectrum-reactive Play/Pause button, widget and supported media-session actions.
+
+> Сейчас доступны публичные беты Windows и Android. Wear OS проходит закрытое тестирование.
 >
-> Windows public beta is available now. Android and Wear OS builds are in private testing.
+> Public Windows and Android betas are available now. Wear OS is in private testing.
 
 Glow DJ — независимый проект с экспериментальным подключением к PromoDJ. Ссылка на оригинальную страницу сета доступна в плеере. На скриншотах показан демонстрационный сеанс.
 
