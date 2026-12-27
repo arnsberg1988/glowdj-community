@@ -14,8 +14,13 @@
 
 <p align="center">
   <strong>Windows beta 0.2.53</strong> · Бесплатно / Free · Portable EXE · 5.83 MiB<br>
-  <a href="https://github.com/arnsberg1988/glowdj-community/releases/download/v0.2.53/GlowDJ-0.2.53.exe">Прямая ссылка / Direct download</a> · <a href="https://github.com/arnsberg1988/glowdj-community/releases">Все версии / Releases</a> · <a href="https://github.com/arnsberg1988/glowdj-community/discussions/1">Отзывы / Feedback</a>
+  <a href="https://github.com/arnsberg1988/glowdj-community/releases/download/v0.2.53/GlowDJ-0.2.53.exe">Прямая ссылка / Direct download</a> · <a href="https://github.com/arnsberg1988/glowdj-community/releases">Все версии / Releases</a> · <a href="https://github.com/arnsberg1988/glowdj-community/discussions/1">Отзывы / Feedback</a><br>
+  <a href="https://arnsberg1988.github.io/glowdj-community/ru/">Сайт Glow DJ</a> · <a href="https://arnsberg1988.github.io/glowdj-community/">Website · 10 languages</a>
 </p>
+
+> **SmartScreen может показать предупреждение.** Glow DJ — начинающий независимый проект. EXE пока без цифровой подписи, так как сертификат издателя — существенная для нас статья расходов. Планируем приобрести его в будущем.
+>
+> **SmartScreen may display a warning.** Glow DJ is an early independent project. The EXE is currently unsigned because a code-signing certificate is a significant expense at this stage. We plan to get one in the future.
 
 <p align="center">
   <img src="assets/station.png" alt="Glow DJ player with automatic DJ mix queue, genre selection and a real-time equalizer" width="100%">
@@ -67,9 +72,9 @@ Enjoy reactive edge lighting or a full-screen visualizer for a TV. Bass, mids an
 
 Settings and favorites are stored in the `Data` folder. Public updates require no GitHub account or token and preserve your data. The interface follows your system language by default, with a manual language selector.
 
-> Сейчас доступна публичная Windows-бета. EXE пока без цифровой подписи издателя, поэтому SmartScreen может показать предупреждение. Версии для Android и Wear OS проходят закрытое тестирование.
+> Сейчас доступна публичная Windows-бета. Версии для Android и Wear OS проходят закрытое тестирование.
 >
-> Windows public beta is available now. The EXE is currently unsigned, so Windows SmartScreen may show a warning. Android and Wear OS builds are in private testing.
+> Windows public beta is available now. Android and Wear OS builds are in private testing.
 
 Glow DJ — независимый проект с экспериментальным подключением к PromoDJ. Ссылка на оригинальную страницу сета доступна в плеере. На скриншотах показан демонстрационный сеанс.
 
