@@ -10,13 +10,13 @@
 
 <p align="center">
   <a href="https://github.com/arnsberg1988/glowdj-community/releases/download/v0.2.53/GlowDJ-0.2.53.exe"><img src="assets/download-windows.png" alt="Download Glow DJ for Windows — скачать EXE" width="375"></a>
-  <a href="https://github.com/arnsberg1988/glowdj-community/releases/download/android-v0.7.2/GlowDJ-Android-0.7.2.apk"><img src="assets/download-android.png" alt="Download Glow DJ for Android — скачать APK" width="375"></a>
+  <a href="https://github.com/arnsberg1988/glowdj-community/releases/download/android-v0.7.3/GlowDJ-Android-0.7.3.apk"><img src="assets/download-android.png" alt="Download Glow DJ for Android — скачать APK" width="375"></a>
 </p>
 
 <p align="center">
   <strong>Windows beta 0.2.53</strong> · Portable EXE · 5.83 MiB<br>
-  <strong>Android beta 0.7.2</strong> · APK · 8.90 MiB · Android 6.0 and up<br>
-  <a href="https://github.com/arnsberg1988/glowdj-community/releases/download/v0.2.53/GlowDJ-0.2.53.exe">Windows EXE</a> · <a href="https://github.com/arnsberg1988/glowdj-community/releases/download/android-v0.7.2/GlowDJ-Android-0.7.2.apk">Android APK</a> · <a href="https://github.com/arnsberg1988/glowdj-community/releases">Все версии / Releases</a> · <a href="https://github.com/arnsberg1988/glowdj-community/discussions/1">Отзывы / Feedback</a><br>
+  <strong>Android beta 0.7.3</strong> · APK · 8.97 MiB · Android 6.0 and up<br>
+  <a href="https://github.com/arnsberg1988/glowdj-community/releases/download/v0.2.53/GlowDJ-0.2.53.exe">Windows EXE</a> · <a href="https://github.com/arnsberg1988/glowdj-community/releases/download/android-v0.7.3/GlowDJ-Android-0.7.3.apk">Android APK</a> · <a href="https://github.com/arnsberg1988/glowdj-community/releases">Все версии / Releases</a> · <a href="https://github.com/arnsberg1988/glowdj-community/discussions/1">Отзывы / Feedback</a><br>
   <a href="https://arnsberg1988.github.io/glowdj-community/ru/">Сайт Glow DJ</a> · <a href="https://arnsberg1988.github.io/glowdj-community/">Website · 10 languages</a>
 </p>
 
@@ -30,9 +30,9 @@
 
 ## Любимые отрезки · Favorite segments
 
-Наш любимый момент в Glow DJ. Когда в сете начинается особенно крутая часть, нажмите **«Запомнить отрезок»**, а в конце — **«Сохранить отрезок»**. Плеер запомнит границы фрагмента. Можно собирать моменты из разных миксов и слушать их по кругу, вперемешку, без повторов до следующего круга. Целый сет тоже можно добавить одним лайком.
+Наш любимый момент в Glow DJ. Когда в сете начинается особенно крутая часть, нажмите **«Запомнить отрезок»** (на Android **Clip**), а в конце — **«Сохранить отрезок»** (на Android **Save**). Плеер запомнит границы фрагмента. Можно собирать моменты из разных миксов и слушать их по кругу, вперемешку, без повторов до следующего круга. Целый сет тоже можно добавить одним лайком.
 
-Mark the start and end of your favorite part of a DJ set. Glow DJ remembers both positions, so you can build a collection of the best moments from different mixes and shuffle them on repeat. You can also save an entire set with a single like.
+Mark the start and end of your favorite part of a DJ set (use **Clip** and **Save** on Android). Glow DJ remembers both positions, so you can build a collection of the best moments from different mixes and shuffle them on repeat. You can also save an entire set with a single like.
 
 <p align="center">
   <img src="assets/favorite-segments.png" alt="Favorite segments library in Glow DJ, showing a saved start and end time" width="100%">
