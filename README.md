@@ -10,13 +10,13 @@
 
 <p align="center">
   <a href="https://github.com/arnsberg1988/glowdj-community/releases/download/v0.2.53/GlowDJ-0.2.53.exe"><img src="assets/download-windows.png" alt="Download Glow DJ for Windows — скачать EXE" width="375"></a>
-  <a href="https://github.com/arnsberg1988/glowdj-community/releases/download/android-v0.6.0/GlowDJ-Android-0.6.0.apk"><img src="assets/download-android.png" alt="Download Glow DJ for Android — скачать APK" width="375"></a>
+  <a href="https://github.com/arnsberg1988/glowdj-community/releases/download/android-v0.7.0/GlowDJ-Android-0.7.0.apk"><img src="assets/download-android.png" alt="Download Glow DJ for Android — скачать APK" width="375"></a>
 </p>
 
 <p align="center">
   <strong>Windows beta 0.2.53</strong> · Portable EXE · 5.83 MiB<br>
-  <strong>Android beta 0.6.0</strong> · APK · 4.31 MiB · Android 6.0 and up<br>
-  <a href="https://github.com/arnsberg1988/glowdj-community/releases/download/v0.2.53/GlowDJ-0.2.53.exe">Windows EXE</a> · <a href="https://github.com/arnsberg1988/glowdj-community/releases/download/android-v0.6.0/GlowDJ-Android-0.6.0.apk">Android APK</a> · <a href="https://github.com/arnsberg1988/glowdj-community/releases">Все версии / Releases</a> · <a href="https://github.com/arnsberg1988/glowdj-community/discussions/1">Отзывы / Feedback</a><br>
+  <strong>Android beta 0.7.0</strong> · APK · 8.90 MiB · Android 6.0 and up<br>
+  <a href="https://github.com/arnsberg1988/glowdj-community/releases/download/v0.2.53/GlowDJ-0.2.53.exe">Windows EXE</a> · <a href="https://github.com/arnsberg1988/glowdj-community/releases/download/android-v0.7.0/GlowDJ-Android-0.7.0.apk">Android APK</a> · <a href="https://github.com/arnsberg1988/glowdj-community/releases">Все версии / Releases</a> · <a href="https://github.com/arnsberg1988/glowdj-community/discussions/1">Отзывы / Feedback</a><br>
   <a href="https://arnsberg1988.github.io/glowdj-community/ru/">Сайт Glow DJ</a> · <a href="https://arnsberg1988.github.io/glowdj-community/">Website · 10 languages</a>
 </p>
 
@@ -38,11 +38,11 @@ Mark the start and end of your favorite part of a DJ set. Glow DJ remembers both
   <img src="assets/favorite-segments.png" alt="Favorite segments library in Glow DJ, showing a saved start and end time" width="100%">
 </p>
 
-## Светомузыка и Мику · Music-reactive visuals (Windows)
+## Светомузыка и Мику · Music-reactive visuals (Windows / Android)
 
-Включите подсветку по краям рабочего стола или полноэкранный ТВ-режим на чёрном фоне. Вспышки и метеоры реагируют на басы, средние и высокие частоты. Мику танцует в такт музыке, и её можно включать отдельно.
+Включите подсветку по краям экрана или полноэкранный ТВ-режим на чёрном фоне. Вспышки и метеоры реагируют на басы, средние и высокие частоты. Мику танцует в такт музыке, и её можно включать отдельно. На Android эффекты поверх других приложений доступны с отдельным разрешением.
 
-Enjoy reactive edge lighting or a full-screen visualizer for a TV. Bass, mids and treble drive the effects. Miku dances along to the music and can be enabled independently.
+Enjoy reactive edge lighting or a full-screen visualizer. Bass, mids and treble drive the effects. Miku dances along to the music and can be enabled independently. Android also supports an optional overlay over other apps with permission.
 
 <p align="center">
   <img src="assets/tv-mode.gif" alt="Silent demonstration of Glow DJ's full-screen music-reactive lighting and dancing Miku" width="100%">
@@ -76,9 +76,9 @@ Settings and favorites are stored in the `Data` folder. Public updates require n
 
 ### Android
 
-Скачайте подписанный APK, подтвердите установку средствами Android и выберите жанры. Доступны фоновое воспроизведение, любимые отрезки, лайк всего сета, история, темы, спектральная кнопка Play/Pause, виджет и доступные системе команды медиасессии. Публичная Android-бета рассчитана на Android 6.0 и новее.
+Скачайте подписанный APK, подтвердите установку средствами Android и выберите жанры. Доступны фоновое воспроизведение, любимые отрезки, лайк всего сета, история, темы, спектральная кнопка Play/Pause, виджет и доступные системе команды медиасессии. Доступны независимые светомузыка и Мику, чёрный полноэкранный режим и загрузка обновлений внутри плеера. Android 6.0 и новее.
 
-Download the signed APK and confirm installation with Android. Enjoy background playback, favorite segments, saving whole sets, listening history, themes, a spectrum-reactive Play/Pause button, widget and supported media-session actions.
+Download the signed APK and confirm installation with Android. Enjoy background playback, favorite segments, saving whole sets, listening history, themes, a spectrum-reactive Play/Pause button, widget, supported media-session actions, music-reactive lighting and Miku, full-screen visuals and verified in-app update downloads.
 
 > Сейчас доступны публичные беты Windows и Android. Wear OS проходит закрытое тестирование.
 >
