@@ -10,13 +10,13 @@
 
 <p align="center">
   <a href="https://github.com/arnsberg1988/glowdj-community/releases/download/v0.2.53/GlowDJ-0.2.53.exe"><img src="assets/download-windows.png" alt="Download Glow DJ for Windows — скачать EXE" width="375"></a>
-  <a href="https://github.com/arnsberg1988/glowdj-community/releases/download/android-v0.7.6/GlowDJ-Android-0.7.6.apk"><img src="assets/download-android.png" alt="Download Glow DJ for Android — скачать APK" width="375"></a>
+  <a href="https://github.com/arnsberg1988/glowdj-community/releases/download/android-v0.7.7/GlowDJ-Android-0.7.7.apk"><img src="assets/download-android.png" alt="Download Glow DJ for Android — скачать APK" width="375"></a>
 </p>
 
 <p align="center">
   <strong>Windows beta 0.2.53</strong> · Portable EXE · 5.83 MiB<br>
-  <strong>Android beta 0.7.6</strong> · APK · 8.95 MiB · Android 6.0 and up<br>
-  <a href="https://github.com/arnsberg1988/glowdj-community/releases/download/v0.2.53/GlowDJ-0.2.53.exe">Windows EXE</a> · <a href="https://github.com/arnsberg1988/glowdj-community/releases/download/android-v0.7.6/GlowDJ-Android-0.7.6.apk">Android APK</a> · <a href="https://github.com/arnsberg1988/glowdj-community/releases">Все версии / Releases</a> · <a href="https://github.com/arnsberg1988/glowdj-community/discussions/1">Отзывы / Feedback</a><br>
+  <strong>Android beta 0.7.7</strong> · APK · 8.95 MiB · Android 6.0 and up<br>
+  <a href="https://github.com/arnsberg1988/glowdj-community/releases/download/v0.2.53/GlowDJ-0.2.53.exe">Windows EXE</a> · <a href="https://github.com/arnsberg1988/glowdj-community/releases/download/android-v0.7.7/GlowDJ-Android-0.7.7.apk">Android APK</a> · <a href="https://github.com/arnsberg1988/glowdj-community/releases">Все версии / Releases</a> · <a href="https://github.com/arnsberg1988/glowdj-community/discussions/1">Отзывы / Feedback</a><br>
   <a href="https://arnsberg1988.github.io/glowdj-community/ru/">Сайт Glow DJ</a> · <a href="https://arnsberg1988.github.io/glowdj-community/">Website · 10 languages</a>
 </p>
 
