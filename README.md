@@ -10,16 +10,16 @@
 
 <p align="center">
   <a href="https://github.com/arnsberg1988/glowdj-community/releases/download/v0.2.53/GlowDJ-0.2.53.exe"><img src="assets/download-windows.png" alt="Download Glow DJ for Windows — скачать EXE" width="375"></a>
-  <a href="https://github.com/arnsberg1988/glowdj-community/releases/download/android-v0.7.10/GlowDJ-Android-0.7.10.apk"><img src="assets/download-android.png" alt="Download Glow DJ for Android — скачать APK" width="375"></a>
+  <a href="https://github.com/arnsberg1988/glowdj-community/releases/download/android-v0.8.0/GlowDJ-Android-0.8.0.apk"><img src="assets/download-android.png" alt="Download Glow DJ for Android — скачать APK" width="375"></a>
   <a href="https://arnsberg1988.github.io/glowdj-community/wear/"><img src="assets/download-wear.png" alt="Wear OS — download information and installation guide" width="375"></a>
 </p>
 
 <p align="center">
   <strong>Windows beta 0.2.53</strong> · Portable EXE · 5.83 MiB<br>
-  <strong>Android beta 0.7.10</strong> · APK · 8.96 MiB · Android 6.0 and up<br>
+  <strong>Android beta 0.8.0</strong> · APK · 8.99 MiB · Android 6.0 and up<br>
   <strong>Wear OS 0.1.0</strong> · Closed beta · Wear OS 3+ · Tested on Google Pixel Watch<br>
   <a href="https://arnsberg1988.github.io/glowdj-community/ru/wear/">Установка на часы</a> · <a href="https://arnsberg1988.github.io/glowdj-community/wear/">Wear OS setup guide</a><br>
-  <a href="https://github.com/arnsberg1988/glowdj-community/releases/download/v0.2.53/GlowDJ-0.2.53.exe">Windows EXE</a> · <a href="https://github.com/arnsberg1988/glowdj-community/releases/download/android-v0.7.10/GlowDJ-Android-0.7.10.apk">Android APK</a> · <a href="https://github.com/arnsberg1988/glowdj-community/releases">Все версии / Releases</a> · <a href="https://github.com/arnsberg1988/glowdj-community/discussions/1">Отзывы / Feedback</a><br>
+  <a href="https://github.com/arnsberg1988/glowdj-community/releases/download/v0.2.53/GlowDJ-0.2.53.exe">Windows EXE</a> · <a href="https://github.com/arnsberg1988/glowdj-community/releases/download/android-v0.8.0/GlowDJ-Android-0.8.0.apk">Android APK</a> · <a href="https://github.com/arnsberg1988/glowdj-community/releases">Все версии / Releases</a> · <a href="https://github.com/arnsberg1988/glowdj-community/discussions/1">Отзывы / Feedback</a><br>
   <a href="https://arnsberg1988.github.io/glowdj-community/ru/">Сайт Glow DJ</a> · <a href="https://arnsberg1988.github.io/glowdj-community/">Website · 10 languages</a>
 </p>
 
@@ -82,6 +82,10 @@ Settings and favorites are stored in the `Data` folder. Public updates require n
 Скачайте подписанный APK, подтвердите установку средствами Android и выберите жанры. Доступны фоновое воспроизведение, любимые отрезки, лайк всего сета, история, темы, спектральная кнопка Play/Pause, виджет и доступные системе команды медиасессии. Доступны независимые светомузыка и Мику, чёрный полноэкранный режим и загрузка обновлений внутри плеера. Android 6.0 и новее.
 
 Download the signed APK and confirm installation with Android. Enjoy background playback, favorite segments, saving whole sets, listening history, themes, a spectrum-reactive Play/Pause button, widget, supported media-session actions, music-reactive lighting and Miku, full-screen visuals and verified in-app update downloads.
+
+В Android 0.8.0 добавлены сенсорная громкость, баланс, задержка, профили предпочтительных аудиовыходов и поддерживаемые системные звуковые эффекты. Возможность подключения нескольких выходов одновременно зависит от Android и устройства.
+
+Android 0.8.0 adds touch sound controls, output profiles, balance, delay and supported native audio effects. Multiple simultaneous outputs depend on the Android device.
 
 ### Wear OS
 
