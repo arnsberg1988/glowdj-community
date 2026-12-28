@@ -43,9 +43,40 @@ p { margin: 0 0 18px; }
 .download { display: inline-flex; gap: 10px; align-items: center; justify-content: center; min-height: 58px; padding: 15px 26px; border-radius: 13px; color: #25180f; background: linear-gradient(105deg, #ffc57d, #ffa14a); font-size: 17px; font-weight: 750; box-shadow: 0 6px 25px #fc8b3024; text-align: center; transition: filter .2s, transform .2s; }
 .download:hover { filter: brightness(1.09); transform: translateY(-2px); }
 .download.android { color: #233319; background: linear-gradient(105deg, #c6e69b, #9fd76b); box-shadow: 0 6px 25px #9fd76b1c; }
+.download.wear { color: #271b38; background: linear-gradient(110deg, #ddc4ff, #b9a2ed 64%, #a4c5f6); box-shadow: 0 6px 25px #b49ce624; }
 .download-pair { gap: 12px; }
 .download-pair .download { padding-inline: 16px; font-size: 15px; min-height: 53px; }
 .android-version { margin-top: 6px; }
+.wear-version { margin-top: 6px; }
+.wear-hero { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); align-items: center; gap: 40px; padding-block: 64px; }
+.wear-availability { display: flex; align-items: baseline; gap: 10px; margin: 22px 0 0; max-width: 550px; color: var(--muted); font-size: 15px; }
+.status-dot { flex: 0 0 9px; height: 9px; border-radius: 50%; background: #e6b778; box-shadow: 0 0 13px #e6b77866; }
+.wear-illustration { position: relative; display: grid; place-items: center; min-height: 390px; isolation: isolate; }
+.wear-illustration::before { content: ''; position: absolute; z-index: -1; width: min(460px, 100%); aspect-ratio: 1; background: radial-gradient(circle, #9a6dda35, #d77f8540 29%, transparent 68%); }
+.wear-strap { position: absolute; width: 130px; height: 390px; border-radius: 39px; background: linear-gradient(90deg, #26232c, #51475d 45%, #272331); border: 1px solid #6a5a7760; box-shadow: inset 0 0 30px #0009; }
+.wear-case { position: relative; display: grid; place-items: center; width: min(280px, 82%); aspect-ratio: 1; border-radius: 50%; padding: 12px; background: linear-gradient(150deg, #857f8b 0%, #312d37 24%, #18151d 63%, #6f6079 92%); border: 1px solid #b6a6c76b; box-shadow: 0 18px 48px #0008, 0 0 24px #dcaef82d; }
+.wear-case::after { content: ''; position: absolute; width: 14px; height: 35px; inset-inline-end: -11px; top: 44%; border-radius: 6px; border: 1px solid #766b84; background: repeating-linear-gradient(0deg,#29232f 0 2px,#5a5064 2px 3px); z-index: -1; }
+.wear-face { display: grid; place-content: center; justify-items: center; gap: 14px; width: 100%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle at 50% 30%, #1a1522, #060608 65%); border: 2px solid #0b090f; box-shadow: inset 0 0 25px #000; }
+.wear-face img { width: 58%; height: auto; filter: drop-shadow(0 0 12px #c08be84a); }
+.wear-face span { background: var(--gradient); color: transparent; background-clip: text; font-size: 23px; font-weight: 750; letter-spacing: -.03em; }
+.wear-tested { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, .7fr); gap: 34px; align-items: center; }
+.tested-list { list-style: none; padding: 0; display: grid; gap: 12px; margin: 20px 0 0; }
+.tested-list li { position: relative; padding-inline-start: 28px; }
+.tested-list li::before { content: '✓'; position: absolute; inset-inline-start: 0; font-weight: 700; color: #b8df8d; }
+.wear-test-note { padding: 24px; border: 1px solid var(--border); border-radius: 17px; background: var(--surface); color: var(--muted); margin: 0; }
+.wear-steps { list-style: none; counter-reset: wear-step; padding: 0; margin: 30px 0; display: grid; gap: 16px; }
+.wear-steps > li { counter-increment: wear-step; display: grid; grid-template-columns: 43px minmax(0,1fr); gap: 16px; padding: 22px; border: 1px solid var(--border); border-radius: 17px; background: var(--surface); }
+.wear-steps > li::before { content: counter(wear-step); width: 39px; height: 39px; display: grid; place-items: center; color: #21182c; background: #d3b8f5; border-radius: 11px; font-weight: 750; }
+.wear-steps p { color: var(--muted); margin: 0 0 10px; }
+.wear-steps p:last-child { margin: 0; }
+.wear-code { margin-top: 16px; }
+.wear-code p { font-size: 14px; }
+.wear-code details { border: 1px solid #40364d; border-radius: 10px; padding: 12px 14px; margin-top: 8px; background: #15121c; }
+.wear-code summary { cursor: pointer; font-size: 14px; color: #d8c4f7; font-weight: 650; }
+.wear-code pre { direction: ltr; text-align: left; unicode-bidi: isolate; white-space: pre; overflow-x: auto; line-height: 1.8; margin: 12px 0 0; padding: 13px 15px; background: #0c0a10; border-radius: 8px; color: #c6e69b; font-size: 13px; }
+.wear-help .inline-link { display: inline-block; margin-top: 12px; }
+.other-version { transition: border-color .2s, background .2s; }
+.other-version:hover { border-color: #b9a2ed; background: #24202c; }
 .beta-info { margin-top: 30px; }
 .download svg { flex: 0 0 22px; }
 .inline-link { color: #dfc5f1; font-weight: 600; }
@@ -81,8 +112,12 @@ footer { border-top: 1px solid var(--border); padding-block: 26px; color: var(--
 .footer-row p { margin: 0; }
 .footer-row a { color: #dfc5f1; }
 @media (max-width: 850px) {
-  .hero, .split, .split.reverse { grid-template-columns: 1fr; gap: 30px; }
+  .hero, .split, .split.reverse, .wear-hero, .wear-tested { grid-template-columns: 1fr; gap: 30px; }
   .hero { padding-block: 52px; }
+  .wear-hero { padding-block: 52px; }
+  .wear-illustration { min-height: 310px; }
+  .wear-strap { height: 310px; width: 116px; }
+  .wear-case { width: min(240px, 80%); }
   .player-shot { max-width: 680px; }
   .player-shot img { transform: none; }
   .feature-grid { grid-template-columns: repeat(2, 1fr); }
@@ -100,6 +135,10 @@ footer { border-top: 1px solid var(--border); padding-block: 26px; color: var(--
   .feature-grid, .twocol { grid-template-columns: 1fr; }
   .feature { padding: 20px; }
   .hero { padding-block: 44px; }
+  .wear-hero { padding-block: 38px; }
+  .wear-steps > li { grid-template-columns: 32px minmax(0,1fr); gap: 10px; padding: 14px; }
+  .wear-steps > li::before { width: 32px; height: 32px; }
+  .wear-code details { padding: 8px; }
   .section { padding-block: 46px; }
 }
 @media (prefers-reduced-motion: reduce) {
