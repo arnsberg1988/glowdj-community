@@ -39,7 +39,8 @@
     "@type": "SoftwareApplication",
     "name": "Glow DJ for Wear OS",
     "operatingSystem": "Wear OS 3+",
-    "softwareVersion": "0.1.0",
+    "softwareVersion": "0.2.0",
+    "downloadUrl": "https://github.com/arnsberg1988/glowdj-community/releases/download/wear-v0.2.0/GlowDJ-Wear-0.2.0.apk",
     "applicationCategory": "MultimediaApplication"
   },
   "publisher": {
@@ -76,15 +77,15 @@
     <section class="intro" aria-labelledby="main-title">
       <div class="container wear-hero">
         <div>
-          <p class="eyebrow"><span dir="ltr">Wear OS · 0.1.0</span> · निजी परीक्षण</p>
+          <p class="eyebrow"><span dir="ltr">Wear OS · 0.2.0</span> · सार्वजनिक बीटा</p>
           <h1 id="main-title"><span dir="ltr">Glow DJ</span><br>आपकी कलाई पर DJ सेट।</h1>
           <p class="lead">Wear OS के लिए Glow DJ एक स्वतंत्र DJ सेट प्लेयर है। घड़ी पर संगीत चुनें, ब्लूटूथ हेडफ़ोन से सुनें और पसंदीदा अंश सहेजें।</p>
-          <div class="actions"><a class="download wear" href="#install">स्थापना कैसे करें</a><a class="inline-link" href="https://arnsberg1988.github.io/glowdj-community/hi/">Glow DJ पर वापस जाएँ</a></div>
-          <p class="wear-availability"><span class="status-dot" aria-hidden="true"></span>संस्करण 0.1.0 का Google Pixel Watch पर परीक्षण हुआ है। आगे के परीक्षण के बाद सार्वजनिक APK यहाँ मिलेगा।</p>
+          <div class="actions"><a class="download wear" href="https://github.com/arnsberg1988/glowdj-community/releases/download/wear-v0.2.0/GlowDJ-Wear-0.2.0.apk">प्लेयर डाउनलोड करें · APK</a><a class="download wear" href="https://github.com/arnsberg1988/glowdj-community/releases/download/wear-v0.2.0/GlowDJ-WatchFace-0.2.0.apk">Rainbow वॉच फेस डाउनलोड करें · APK</a><a class="inline-link" href="#install">स्थापना कैसे करें</a><a class="inline-link" href="https://arnsberg1988.github.io/glowdj-community/hi/">Glow DJ पर वापस जाएँ</a></div>
+          <p class="wear-availability"><span class="status-dot" aria-hidden="true"></span>0.1.0 को Google Pixel Watch पर परखा गया था। नया 0.2.0 प्लेयर और Rainbow वॉच फेस सार्वजनिक बीटा में उपलब्ध हैं।</p>
         </div>
         <div class="wear-illustration" aria-hidden="true">
           <div class="wear-strap"></div>
-          <div class="wear-case"><div class="wear-face"><img src="../../assets/glow-dj-icon.png" width="160" height="158" alt=""><span>Glow DJ</span></div></div>
+          <div class="wear-case"><div class="wear-face"><img src="../../assets/watchface-preview.png" width="450" height="450" alt="Glow DJ Rainbow"></div></div>
         </div>
       </div>
     </section>
@@ -97,18 +98,18 @@
       </section>
       <section class="section wear-tested" aria-labelledby="tested-heading">
         <div>
-          <h2 id="tested-heading">Google Pixel Watch पर परीक्षण</h2>
+          <h2 id="tested-heading">Google Pixel Watch पर परीक्षण (0.1.0)</h2>
           <ul class="tested-list"><li>Windows कंप्यूटर से वायरलेस स्थापना</li>
             <li>घड़ी से जुड़े AirPods Pro पर DJ सेट चलाना</li>
             <li>प्लेबैक में आगे जाना और पसंदीदा अंश सुनना</li>
             <li>डिजिटल क्राउन से स्क्रॉल करना</li></ul>
         </div>
-        <p class="wear-test-note">अन्य घड़ियाँ, लंबी अवधि की बैटरी, स्क्रीन बंद होने पर प्लेबैक और दोबारा कनेक्शन का परीक्षण बाकी है।</p>
+        <p class="wear-test-note">दूरी के लिए Glow DJ में गतिविधि की अनुमति दें। SpO₂ संगत डेटा स्रोत पर निर्भर है। नई सुविधाओं का असली घड़ियों पर परीक्षण बाकी है।</p>
       </section>
       <section class="section" id="install" aria-labelledby="install-heading">
-        <div class="section-copy"><h2 id="install-heading">स्थापना कैसे करें</h2><p>सार्वजनिक APK मिलने पर ये चरण अपनाएँ। घड़ी और कंप्यूटर अभी तैयार कर सकते हैं।</p></div>
+        <div class="section-copy"><h2 id="install-heading">स्थापना कैसे करें</h2><p>प्लेयर APK और वैकल्पिक वॉच फेस APK डाउनलोड करें। पहले प्लेयर इंस्टॉल करें। वॉच फेस के लिए Wear OS 5 (API 34) या नया चाहिए। फिर Glow DJ Rainbow चुनें। सेटिंग में Updates हस्ताक्षरित संस्करण जाँचता है; इंस्टॉलेशन Wear OS पर निर्भर है।</p></div>
         <ol class="wear-steps">
-          <li><div><h3>कंप्यूटर तैयार करें</h3><p>नवीनतम Android SDK Platform-Tools डाउनलोड करके फ़ाइलें निकालें। Wear OS APK जारी होने पर उसे platform-tools फ़ोल्डर में रखें और वहीं टर्मिनल खोलें।</p><a class="inline-link" href="https://developer.android.com/tools/releases/platform-tools">Android SDK Platform-Tools ↗</a></div></li>
+          <li><div><h3>कंप्यूटर तैयार करें</h3><p>Android SDK Platform-Tools डाउनलोड करें, निकालें, APK उस फ़ोल्डर में रखें और टर्मिनल खोलें।</p><a class="inline-link" href="https://developer.android.com/tools/releases/platform-tools">Android SDK Platform-Tools ↗</a></div></li>
           <li><div><h3>एक ही Wi-Fi से जोड़ें</h3><p>कंप्यूटर और घड़ी एक ही Wi-Fi नेटवर्क पर होने चाहिए। फ़ोन हॉटस्पॉट भी चलेगा, अगर दोनों उपकरण आपस में जुड़ सकें।</p></div></li>
           <li><div><h3>डेवलपर विकल्प चालू करें</h3><p>घड़ी पर Settings → System → About खोलें। Build number (Versions के अंदर हो सकता है) पर सात बार टैप करें। Developer options में ADB और Wireless debugging सक्षम करके नेटवर्क की अनुमति दें।</p></div></li>
           <li><div><h3>पेयर करें और कनेक्ट करें</h3><p>घड़ी पर Pair new device चुनें, pair कमांड चलाएँ और घड़ी पर दिखा छह अंकों का कोड डालें। Wireless debugging पर लौटें और कनेक्शन का पता व पोर्ट देखें। यह पोर्ट आमतौर पर पेयरिंग पोर्ट से अलग होता है।</p></div></li>
@@ -117,11 +118,13 @@
             <details open><summary>Windows PowerShell</summary><pre dir="ltr"><code>.\adb.exe pair 192.168.1.23:37123
 .\adb.exe connect 192.168.1.23:42187
 .\adb.exe devices
-.\adb.exe -s 192.168.1.23:42187 install -r &quot;GlowDJ-Wear-X.Y.Z.apk&quot;</code></pre></details>
+.\adb.exe -s 192.168.1.23:42187 install -r &quot;GlowDJ-Wear-0.2.0.apk&quot;
+.\adb.exe -s 192.168.1.23:42187 install -r &quot;GlowDJ-WatchFace-0.2.0.apk&quot;</code></pre></details>
             <details><summary>macOS / Linux</summary><pre dir="ltr"><code>./adb pair 192.168.1.23:37123
 ./adb connect 192.168.1.23:42187
 ./adb devices
-./adb -s 192.168.1.23:42187 install -r &quot;GlowDJ-Wear-X.Y.Z.apk&quot;</code></pre></details>
+./adb -s 192.168.1.23:42187 install -r &quot;GlowDJ-Wear-0.2.0.apk&quot;
+./adb -s 192.168.1.23:42187 install -r &quot;GlowDJ-WatchFace-0.2.0.apk&quot;</code></pre></details>
           </div></div></li>
         </ol>
         <aside class="feature wear-help"><h3>कनेक्शन न हो तो</h3><p>जाँचें कि दोनों एक ही Wi-Fi नेटवर्क पर हैं और आपस में संपर्क कर सकते हैं। दूसरा हॉटस्पॉट आज़माएँ, वायरलेस डिबगिंग फिर चालू करें या kill-server और start-server से ADB रीस्टार्ट करें। दोनों पोर्ट अलग हैं।</p><a class="inline-link" href="https://developer.android.com/training/wearables/get-started/debug-wifi">Google के आधिकारिक निर्देश ↗</a></aside>

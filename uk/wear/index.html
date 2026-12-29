@@ -39,7 +39,8 @@
     "@type": "SoftwareApplication",
     "name": "Glow DJ for Wear OS",
     "operatingSystem": "Wear OS 3+",
-    "softwareVersion": "0.1.0",
+    "softwareVersion": "0.2.0",
+    "downloadUrl": "https://github.com/arnsberg1988/glowdj-community/releases/download/wear-v0.2.0/GlowDJ-Wear-0.2.0.apk",
     "applicationCategory": "MultimediaApplication"
   },
   "publisher": {
@@ -76,15 +77,15 @@
     <section class="intro" aria-labelledby="main-title">
       <div class="container wear-hero">
         <div>
-          <p class="eyebrow"><span dir="ltr">Wear OS · 0.1.0</span> · Закрите тестування</p>
+          <p class="eyebrow"><span dir="ltr">Wear OS · 0.2.0</span> · Публічна бета</p>
           <h1 id="main-title"><span dir="ltr">Glow DJ</span><br>Твої DJ-сети на зап’ясті.</h1>
           <p class="lead">Glow DJ для Wear OS — автономний плеєр DJ-сетів. Обирай музику на годиннику, слухай через Bluetooth-навушники й зберігай улюблені фрагменти.</p>
-          <div class="actions"><a class="download wear" href="#install">Як установити</a><a class="inline-link" href="https://arnsberg1988.github.io/glowdj-community/uk/">Повернутися до Glow DJ</a></div>
-          <p class="wear-availability"><span class="status-dot" aria-hidden="true"></span>Версія 0.1.0 перевірена на Google Pixel Watch. Публічний APK для годинника з’явиться тут після подальшого тестування.</p>
+          <div class="actions"><a class="download wear" href="https://github.com/arnsberg1988/glowdj-community/releases/download/wear-v0.2.0/GlowDJ-Wear-0.2.0.apk">Завантажити плеєр · APK</a><a class="download wear" href="https://github.com/arnsberg1988/glowdj-community/releases/download/wear-v0.2.0/GlowDJ-WatchFace-0.2.0.apk">Завантажити райдужний циферблат · APK</a><a class="inline-link" href="#install">Як установити</a><a class="inline-link" href="https://arnsberg1988.github.io/glowdj-community/uk/">Повернутися до Glow DJ</a></div>
+          <p class="wear-availability"><span class="status-dot" aria-hidden="true"></span>Версію 0.1.0 перевірено на Google Pixel Watch. Новий плеєр 0.2.0 і циферблат доступні для відкритого бета-тестування.</p>
         </div>
         <div class="wear-illustration" aria-hidden="true">
           <div class="wear-strap"></div>
-          <div class="wear-case"><div class="wear-face"><img src="../../assets/glow-dj-icon.png" width="160" height="158" alt=""><span>Glow DJ</span></div></div>
+          <div class="wear-case"><div class="wear-face"><img src="../../assets/watchface-preview.png" width="450" height="450" alt="Glow DJ Rainbow"></div></div>
         </div>
       </div>
     </section>
@@ -97,18 +98,18 @@
       </section>
       <section class="section wear-tested" aria-labelledby="tested-heading">
         <div>
-          <h2 id="tested-heading">Перевірено на Google Pixel Watch</h2>
+          <h2 id="tested-heading">Перевірено на Google Pixel Watch (0.1.0)</h2>
           <ul class="tested-list"><li>Бездротове встановлення з ПК на Windows</li>
             <li>Відтворення DJ-сетів через AirPods Pro, під’єднані до годинника</li>
             <li>Перемотування й відтворення улюблених фрагментів</li>
             <li>Прокручування цифровою коронкою</li></ul>
         </div>
-        <p class="wear-test-note">Інші моделі, витрати заряду під час тривалого прослуховування, відтворення з вимкненим екраном і відновлення з’єднання ще треба перевірити.</p>
+        <p class="wear-test-note">Для кілометрів дозволь доступ до активності у Glow DJ. SpO₂ доступний лише за наявності сумісного джерела. Нові функції ще треба перевірити на годинниках.</p>
       </section>
       <section class="section" id="install" aria-labelledby="install-heading">
-        <div class="section-copy"><h2 id="install-heading">Як установити</h2><p>Виконай ці кроки, коли з’явиться публічний APK. Годинник і комп’ютер можна підготувати вже зараз.</p></div>
+        <div class="section-copy"><h2 id="install-heading">Як установити</h2><p>Завантаж APK плеєра і за бажанням циферблата. Спочатку встанови плеєр. Циферблат потребує Wear OS 5 (API 34) або новішої версії. Обери Glow DJ Rainbow у списку. Оновлення перевіряють підписані версії; встановлення залежить від Wear OS.</p></div>
         <ol class="wear-steps">
-          <li><div><h3>Підготуй комп’ютер</h3><p>Завантаж актуальні Android SDK Platform-Tools і розпакуй архів. Коли APK Wear OS буде опубліковано, збережи його в папці platform-tools та відкрий у ній термінал.</p><a class="inline-link" href="https://developer.android.com/tools/releases/platform-tools">Android SDK Platform-Tools ↗</a></div></li>
+          <li><div><h3>Підготуй комп’ютер</h3><p>Завантаж Android SDK Platform-Tools, розпакуй, збережи APK у цій папці й відкрий термінал.</p><a class="inline-link" href="https://developer.android.com/tools/releases/platform-tools">Android SDK Platform-Tools ↗</a></div></li>
           <li><div><h3>Під’єднай обидва пристрої до Wi-Fi</h3><p>Комп’ютер і годинник мають бути в одній мережі Wi-Fi. Підійде й точка доступу телефона, якщо пристрої можуть обмінюватися даними.</p></div></li>
           <li><div><h3>Увімкни параметри розробника</h3><p>На годиннику відкрий Налаштування → Система → Про годинник. Натисни сім разів номер збірки (може бути в розділі «Версії»). У параметрах розробника ввімкни налагодження ADB і бездротове налагодження, підтвердь мережу.</p></div></li>
           <li><div><h3>Виконай сполучення і підключення</h3><p>Обери сполучення нового пристрою, виконай pair та введи шестизначний код з годинника. Повернися на екран бездротового налагодження і знайди адресу та порт підключення, зазвичай відмінний від порту сполучення.</p></div></li>
@@ -117,11 +118,13 @@
             <details open><summary>Windows PowerShell</summary><pre dir="ltr"><code>.\adb.exe pair 192.168.1.23:37123
 .\adb.exe connect 192.168.1.23:42187
 .\adb.exe devices
-.\adb.exe -s 192.168.1.23:42187 install -r &quot;GlowDJ-Wear-X.Y.Z.apk&quot;</code></pre></details>
+.\adb.exe -s 192.168.1.23:42187 install -r &quot;GlowDJ-Wear-0.2.0.apk&quot;
+.\adb.exe -s 192.168.1.23:42187 install -r &quot;GlowDJ-WatchFace-0.2.0.apk&quot;</code></pre></details>
             <details><summary>macOS / Linux</summary><pre dir="ltr"><code>./adb pair 192.168.1.23:37123
 ./adb connect 192.168.1.23:42187
 ./adb devices
-./adb -s 192.168.1.23:42187 install -r &quot;GlowDJ-Wear-X.Y.Z.apk&quot;</code></pre></details>
+./adb -s 192.168.1.23:42187 install -r &quot;GlowDJ-Wear-0.2.0.apk&quot;
+./adb -s 192.168.1.23:42187 install -r &quot;GlowDJ-WatchFace-0.2.0.apk&quot;</code></pre></details>
           </div></div></li>
         </ol>
         <aside class="feature wear-help"><h3>Якщо підключитися не вдається</h3><p>Перевір спільну мережу Wi-Fi та можливість зв’язку між пристроями. Спробуй іншу точку доступу, повторно ввімкни бездротове налагодження або перезапусти ADB командами kill-server і start-server. Порти сполучення й підключення різні.</p><a class="inline-link" href="https://developer.android.com/training/wearables/get-started/debug-wifi">Офіційна інструкція Google ↗</a></aside>

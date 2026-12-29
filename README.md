@@ -17,7 +17,7 @@
 <p align="center">
   <strong>Windows beta 0.2.53</strong> · Portable EXE · 5.83 MiB<br>
   <strong>Android beta 0.8.5</strong> · APK · 10.40 MiB · Android 6.0 and up<br>
-  <strong>Wear OS 0.1.0</strong> · Closed beta · Wear OS 3+ · Tested on Google Pixel Watch<br>
+  <strong>Wear OS 0.2.0</strong> · Public beta · Wear OS 3+ · Rainbow watch face: Wear OS 5+<br>
   <a href="https://arnsberg1988.github.io/glowdj-community/ru/wear/">Установка на часы</a> · <a href="https://arnsberg1988.github.io/glowdj-community/wear/">Wear OS setup guide</a><br>
   <a href="https://github.com/arnsberg1988/glowdj-community/releases/download/v0.2.53/GlowDJ-0.2.53.exe">Windows EXE</a> · <a href="https://github.com/arnsberg1988/glowdj-community/releases/download/android-v0.8.5/GlowDJ-Android-0.8.5.apk">Android APK</a> · <a href="https://github.com/arnsberg1988/glowdj-community/releases">Все версии / Releases</a> · <a href="https://github.com/arnsberg1988/glowdj-community/discussions/1">Отзывы / Feedback</a><br>
   <a href="https://arnsberg1988.github.io/glowdj-community/ru/">Сайт Glow DJ</a> · <a href="https://arnsberg1988.github.io/glowdj-community/">Website · 10 languages</a>
@@ -99,13 +99,13 @@ Android 0.8.5. The station automatically replenishes the queue; system output se
 
 ### Wear OS
 
-Автономный плеер для часов на Wear OS 3 и новее. Версию 0.1.0 проверили на Google Pixel Watch с Bluetooth-наушниками AirPods Pro: работает воспроизведение, перемотка и любимые отрезки. [Подробная инструкция по установке](https://arnsberg1988.github.io/glowdj-community/ru/wear/). Публичный APK появится здесь после дальнейшего тестирования.
+Автономный плеер для часов на Wear OS 3 и новее. Версию 0.1.0 проверили на Google Pixel Watch с Bluetooth-наушниками AirPods Pro: работает воспроизведение, перемотка и любимые отрезки. [Подробная инструкция по установке](https://arnsberg1988.github.io/glowdj-community/ru/wear/). Версия 0.2.0 доступна для публичного тестирования. Новый круглый интерфейс, громкость на коронке, светомузыка, любимые отрезки и отдельный радужный циферблат с управлением плеером. [Плеер APK](https://github.com/arnsberg1988/glowdj-community/releases/download/wear-v0.2.0/GlowDJ-Wear-0.2.0.apk) · [Циферблат APK](https://github.com/arnsberg1988/glowdj-community/releases/download/wear-v0.2.0/GlowDJ-WatchFace-0.2.0.apk). Новые функции ещё предстоит проверить на часах.
 
-A standalone player for Wear OS 3 and newer. Version 0.1.0 was tested on Google Pixel Watch with AirPods Pro, including playback, seeking and favorite segments. [Detailed installation guide and compatibility](https://arnsberg1988.github.io/glowdj-community/wear/). The public watch APK will be available after further testing.
+A standalone player for Wear OS 3 and newer. Version 0.1.0 was tested on Google Pixel Watch with AirPods Pro, including playback, seeking and favorite segments. [Detailed installation guide and compatibility](https://arnsberg1988.github.io/glowdj-community/wear/). Version 0.2.0 is a public beta with a circular player UI, crown volume, reactive visuals, favorite segments and a separate Rainbow watch face. [Player APK](https://github.com/arnsberg1988/glowdj-community/releases/download/wear-v0.2.0/GlowDJ-Wear-0.2.0.apk) · [Watch face APK](https://github.com/arnsberg1988/glowdj-community/releases/download/wear-v0.2.0/GlowDJ-WatchFace-0.2.0.apk). The new features await real-device testing.
 
-> Сейчас доступны публичные беты Windows и Android. Wear OS проходит закрытое тестирование.
+> Сейчас доступны публичные беты Windows, Android и Wear OS.
 >
-> Public Windows and Android betas are available now. Wear OS is in private testing.
+> Public Windows, Android and Wear OS betas are available now.
 
 Glow DJ — независимый проект с экспериментальным подключением к PromoDJ. Ссылка на оригинальную страницу сета доступна в плеере. На скриншотах показан демонстрационный сеанс.
 
