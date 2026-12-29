@@ -39,8 +39,8 @@
     "@type": "SoftwareApplication",
     "name": "Glow DJ for Wear OS",
     "operatingSystem": "Wear OS 3+",
-    "softwareVersion": "0.2.0",
-    "downloadUrl": "https://github.com/arnsberg1988/glowdj-community/releases/download/wear-v0.2.0/GlowDJ-Wear-0.2.0.apk",
+    "softwareVersion": "0.2.1",
+    "downloadUrl": "https://github.com/arnsberg1988/glowdj-community/releases/download/wear-v0.2.1/GlowDJ-Wear-0.2.1.apk",
     "applicationCategory": "MultimediaApplication"
   },
   "publisher": {
@@ -77,11 +77,11 @@
     <section class="intro" aria-labelledby="main-title">
       <div class="container wear-hero">
         <div>
-          <p class="eyebrow"><span dir="ltr">Wear OS · 0.2.0</span> · 公开测试版</p>
+          <p class="eyebrow"><span dir="ltr">Wear OS · 0.2.1</span> · 公开测试版</p>
           <h1 id="main-title"><span dir="ltr">Glow DJ</span><br>腕上的 DJ 串烧。</h1>
           <p class="lead">Glow DJ Wear OS 版是一款独立的 DJ 串烧播放器。直接在手表上选歌，使用蓝牙耳机聆听并收藏喜爱的片段。</p>
-          <div class="actions"><a class="download wear" href="https://github.com/arnsberg1988/glowdj-community/releases/download/wear-v0.2.0/GlowDJ-Wear-0.2.0.apk">下载播放器 · APK</a><a class="download wear" href="https://github.com/arnsberg1988/glowdj-community/releases/download/wear-v0.2.0/GlowDJ-WatchFace-0.2.0.apk">下载 Rainbow 表盘 · APK</a><a class="inline-link" href="#install">安装方法</a><a class="inline-link" href="https://arnsberg1988.github.io/glowdj-community/zh/">返回 Glow DJ</a></div>
-          <p class="wear-availability"><span class="status-dot" aria-hidden="true"></span>0.1.0 版本已在 Google Pixel Watch 上测试。全新 0.2.0 播放器和 Rainbow 表盘现已开放测试。</p>
+          <div class="actions"><a class="download wear" href="https://github.com/arnsberg1988/glowdj-community/releases/download/wear-v0.2.1/GlowDJ-Wear-0.2.1.apk">下载播放器 · APK</a><a class="download wear" href="https://github.com/arnsberg1988/glowdj-community/releases/download/wear-v0.2.1/GlowDJ-WatchFace-0.2.1.apk">下载 Rainbow 表盘 · APK</a><a class="inline-link" href="#install">安装方法</a><a class="inline-link" href="https://arnsberg1988.github.io/glowdj-community/zh/">返回 Glow DJ</a></div>
+          <p class="wear-availability"><span class="status-dot" aria-hidden="true"></span>0.1.0 版本已在 Google Pixel Watch 上测试。全新 0.2.1 播放器和 Rainbow 表盘现已开放测试。</p>
         </div>
         <div class="wear-illustration" aria-hidden="true">
           <div class="wear-strap"></div>
@@ -104,7 +104,7 @@
             <li>进度跳转和收藏片段播放</li>
             <li>通过数字表冠滚动界面</li></ul>
         </div>
-        <p class="wear-test-note">若要显示距离，请在 Glow DJ 中允许活动权限。SpO₂ 仅在兼容数据源可用时显示。新功能仍需在真实手表上测试。</p>
+        <p class="wear-test-note">若要显示距离，请在 Glow DJ 中允许活动权限。SpO₂ 仅在兼容数据源可用时显示。新功能仍需在真实手表上测试。 Glow DJ Rainbow 已在 Pixel Watch 2 上安装并选用。已知问题：首次设备测试中，表盘播放控制无响应。</p>
       </section>
       <section class="section" id="install" aria-labelledby="install-heading">
         <div class="section-copy"><h2 id="install-heading">安装方法</h2><p>下载播放器 APK，也可下载表盘 APK。先安装播放器。表盘需要 Wear OS 5（API 34）或更高版本。随后在表盘选择器中选择 Glow DJ Rainbow。播放器设置中的更新会检查已签名版本，安装取决于 Wear OS。</p></div>
@@ -118,13 +118,13 @@
             <details open><summary>Windows PowerShell</summary><pre dir="ltr"><code>.\adb.exe pair 192.168.1.23:37123
 .\adb.exe connect 192.168.1.23:42187
 .\adb.exe devices
-.\adb.exe -s 192.168.1.23:42187 install -r &quot;GlowDJ-Wear-0.2.0.apk&quot;
-.\adb.exe -s 192.168.1.23:42187 install -r &quot;GlowDJ-WatchFace-0.2.0.apk&quot;</code></pre></details>
+.\adb.exe -s 192.168.1.23:42187 install -r &quot;GlowDJ-Wear-0.2.1.apk&quot;
+.\adb.exe -s 192.168.1.23:42187 install -r &quot;GlowDJ-WatchFace-0.2.1.apk&quot;</code></pre></details>
             <details><summary>macOS / Linux</summary><pre dir="ltr"><code>./adb pair 192.168.1.23:37123
 ./adb connect 192.168.1.23:42187
 ./adb devices
-./adb -s 192.168.1.23:42187 install -r &quot;GlowDJ-Wear-0.2.0.apk&quot;
-./adb -s 192.168.1.23:42187 install -r &quot;GlowDJ-WatchFace-0.2.0.apk&quot;</code></pre></details>
+./adb -s 192.168.1.23:42187 install -r &quot;GlowDJ-Wear-0.2.1.apk&quot;
+./adb -s 192.168.1.23:42187 install -r &quot;GlowDJ-WatchFace-0.2.1.apk&quot;</code></pre></details>
           </div></div></li>
         </ol>
         <aside class="feature wear-help"><h3>连接失败时</h3><p>确认两个设备同处一个 Wi-Fi，并允许设备间通信。尝试其他热点，重新开启无线调试，或使用 kill-server 和 start-server 重启 ADB。配对端口与连接端口不同。</p><a class="inline-link" href="https://developer.android.com/training/wearables/get-started/debug-wifi">Google 官方说明 ↗</a></aside>
